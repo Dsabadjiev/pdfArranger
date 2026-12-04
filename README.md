@@ -1,4 +1,6 @@
 # pdfcompose
+Written by Claude, with some minor modifications by authors based on use. 
+
 
 Arrange plots and pages from many PDFs into one document. You describe the layout in a
 short text file (or a Python script). pdfcompose writes an **editable LaTeX file** and
